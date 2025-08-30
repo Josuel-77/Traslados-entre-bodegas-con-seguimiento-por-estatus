@@ -1,0 +1,2 @@
+# Traslados-entre-bodegas-con-seguimiento-por-estatus
+Sistema de traslados, que vaya por estatus, que sea compatible con Odoo 17, en código Python no se si funciona , esto debe permitir que la mercaderia este "vigilada" , y que las personas tengan visibilidad de donde esta la mercaderia, que se cargue o descargue de las bodegas solo cuando las personas esten seguras de que se debe cargar o descargar
